@@ -1,0 +1,4 @@
+# generated
+*.o
+xlsxgen
+output.xlsx

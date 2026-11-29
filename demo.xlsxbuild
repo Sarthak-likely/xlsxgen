@@ -1,0 +1,14 @@
+# demo.xlsxbuild
+sheet "Sales"
+header 1 1 "Product"
+header 1 2 "Q1"
+header 1 3 "Q2"
+cell 2 1 "Widgets"
+cell 2 2 120
+cell 2 3 150
+cell 3 1 "Gadgets"
+cell 3 2 80
+cell 3 3 95
+cell 4 1 "Total"
+formula 4 2 =SUM(B2:B3)
+formula 4 3 =SUM(C2:C3)
